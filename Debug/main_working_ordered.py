@@ -457,7 +457,7 @@ def cs_body():
         # OPEN THE CAMERA
         open_camera(camera_view_placeholder)
 
-    st.markdown("Made by Auto_Matrix")
+    st.markdown("Made by Supreet Kothuri")
 
 
 if __name__ == "__main__":

@@ -13,7 +13,7 @@ def main():
     st.title("Welcome to Camera Doodler")
     st.sidebar.write("### Menu")
 
-    page = st.sidebar.radio("Go to", ("Home", "About Team", "Instructions"))
+    page = st.sidebar.radio("Go to", ("Home", "About Developer", "Instructions"))
 
     if page == "Home":
         from homepage import home_page 
@@ -24,7 +24,7 @@ def main():
             subprocess.Popen(
                 ["streamlit", "run", "freestyle.py"]
             ) 
-    elif page == "About Team":
+    elif page == "About Developer":
         from about_team import about_project, about_team
 
         cs_sidebar()  

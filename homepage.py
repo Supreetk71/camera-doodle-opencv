@@ -16,7 +16,7 @@
 #     if open_camera_button:
 #         open_camera(camera_view_placeholder)
 
-#     st.markdown("Made by Team Automatrix - HackSRM 2024")
+#     st.markdown("Made by Supreet Kothuri")
 
 
 # def display_history():
@@ -93,9 +93,9 @@ def cs_body():
         else:
             st.warning("Camera access denied.")
 
-    st.markdown("Made by Team Automatrix - HackSRM 2024") 
+    st.markdown("Made by Supreet Kothuri") 
 
-    st.markdown('<p style="font-size: 16px; color: #ffffff; padding-top: 50px;">Made by Team Automatrix - HackSRM 2024</p>', unsafe_allow_html=True)
+    st.markdown('<p style="font-size: 16px; color: #ffffff; padding-top: 50px;">Made by Supreet Kothuri</p>', unsafe_allow_html=True)
 
 def home_page():
     cs_sidebar()
